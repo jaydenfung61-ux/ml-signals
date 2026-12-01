@@ -1,5 +1,98 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "run": "Close",
-  "signals": []
+  "signals": [
+    {
+      "label": "SPY",
+      "price": 732.9199829101562,
+      "chg": 0.6315871512080795,
+      "bias": "BEAR",
+      "conf": 72,
+      "iv": 32.1,
+      "ivr": 98,
+      "strategy": "Bear Call Spread",
+      "strikes": "S$762C / B$787C",
+      "expiry": "Dec 18",
+      "vol_ratio": 0.93,
+      "atr_pct": 2.21,
+      "points": -4,
+      "breakdown": {
+        "price_vs_ema20": false,
+        "price_vs_ema50": false,
+        "ema20_vs_ema50": false,
+        "momentum_5bar": true,
+        "volume_above_avg": false,
+        "atr_calm": false
+      }
+    },
+    {
+      "label": "QQQ",
+      "price": 658.1500244140625,
+      "chg": 1.0998685520663187,
+      "bias": "BEAR",
+      "conf": 78,
+      "iv": 48.0,
+      "ivr": 97,
+      "strategy": "Bear Call Spread",
+      "strikes": "S$697C / B$727C",
+      "expiry": "Dec 18",
+      "vol_ratio": 0.81,
+      "atr_pct": 3.37,
+      "points": -5,
+      "breakdown": {
+        "price_vs_ema20": false,
+        "price_vs_ema50": false,
+        "ema20_vs_ema50": false,
+        "momentum_5bar": true,
+        "volume_above_avg": false,
+        "atr_calm": false
+      }
+    },
+    {
+      "label": "DJX (DIA)",
+      "price": 507.42999267578125,
+      "chg": -0.033493582681265455,
+      "bias": "BEAR",
+      "conf": 72,
+      "iv": 26.7,
+      "ivr": 98,
+      "strategy": "Bear Call Spread",
+      "strikes": "S$524C / B$539C",
+      "expiry": "Dec 18",
+      "vol_ratio": 0.51,
+      "atr_pct": 1.74,
+      "points": -4,
+      "breakdown": {
+        "price_vs_ema20": false,
+        "price_vs_ema50": false,
+        "ema20_vs_ema50": false,
+        "momentum_5bar": true,
+        "volume_above_avg": false,
+        "atr_calm": false
+      }
+    },
+    {
+      "label": "MRUT (IWM)",
+      "price": 273.6000061035156,
+      "chg": -0.06939714214408976,
+      "bias": "BULL",
+      "conf": 50,
+      "iv": 31.3,
+      "ivr": 97,
+      "strategy": "Bull Put Spread",
+      "strikes": "S$264P / B$254P",
+      "expiry": "Dec 18",
+      "vol_ratio": 0.78,
+      "atr_pct": 2.11,
+      "points": 0,
+      "breakdown": {
+        "price_vs_ema20": true,
+        "price_vs_ema50": false,
+        "ema20_vs_ema50": false,
+        "momentum_5bar": true,
+        "volume_above_avg": false,
+        "atr_calm": false
+      }
+    }
+  ]
 }
