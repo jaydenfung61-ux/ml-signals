@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "run": "Close",
+  "date": "2026-12-01",
+  "run": "Open",
   "signals": [
     {
       "label": "SPY",
