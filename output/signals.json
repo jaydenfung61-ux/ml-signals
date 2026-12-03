@@ -4,8 +4,8 @@
   "signals": [
     {
       "label": "SPY",
-      "price": 738.1599731445312,
-      "chg": -0.09474220026927105,
+      "price": 738.4199829101562,
+      "chg": -0.05955153210751574,
       "bias": "BULL",
       "conf": 50,
       "iv": 31.5,
@@ -13,7 +13,7 @@
       "strategy": "Bull Put Spread",
       "strikes": "S$710P / B$685P",
       "expiry": "Dec 18",
-      "vol_ratio": 0.38,
+      "vol_ratio": 0.42,
       "atr_pct": 2.1,
       "points": 0,
       "breakdown": {
@@ -27,16 +27,16 @@
     },
     {
       "label": "QQQ",
-      "price": 670.85498046875,
-      "chg": 0.6896662918042251,
+      "price": 671.9299926757812,
+      "chg": 0.8510165441492967,
       "bias": "BEAR",
       "conf": 55,
-      "iv": 48.2,
+      "iv": 48.3,
       "ivr": 97,
       "strategy": "Bear Call Spread",
-      "strikes": "S$710C / B$740C",
+      "strikes": "S$712C / B$742C",
       "expiry": "Dec 18",
-      "vol_ratio": 0.46,
+      "vol_ratio": 0.5,
       "atr_pct": 3.13,
       "points": -1,
       "breakdown": {
@@ -50,8 +50,8 @@
     },
     {
       "label": "DJX (DIA)",
-      "price": 511.43548583984375,
-      "chg": -0.22912146569155079,
+      "price": 511.0899963378906,
+      "chg": -0.29651958742656914,
       "bias": "BULL",
       "conf": 50,
       "iv": 24.1,
@@ -59,7 +59,7 @@
       "strategy": "Bull Put Spread",
       "strikes": "S$496P / B$486P",
       "expiry": "Dec 18",
-      "vol_ratio": 0.35,
+      "vol_ratio": 0.39,
       "atr_pct": 1.73,
       "points": 0,
       "breakdown": {
@@ -73,8 +73,8 @@
     },
     {
       "label": "MRUT (IWM)",
-      "price": 276.2049865722656,
-      "chg": -0.27620848650243834,
+      "price": 276.3599853515625,
+      "chg": -0.22024618783698102,
       "bias": "BULL",
       "conf": 50,
       "iv": 31.0,
@@ -82,7 +82,7 @@
       "strategy": "Bull Put Spread",
       "strikes": "S$266P / B$256P",
       "expiry": "Dec 18",
-      "vol_ratio": 0.51,
+      "vol_ratio": 0.55,
       "atr_pct": 2.04,
       "points": 0,
       "breakdown": {
