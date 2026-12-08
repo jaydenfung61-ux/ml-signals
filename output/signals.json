@@ -1,5 +1,98 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "run": "Close",
-  "signals": []
+  "signals": [
+    {
+      "label": "SPY",
+      "price": 721.1400146484375,
+      "chg": -0.9531922698751805,
+      "bias": "BEAR",
+      "conf": 82,
+      "iv": 27.8,
+      "ivr": 81,
+      "strategy": "Bear Call Spread",
+      "strikes": "S$745C / B$765C",
+      "expiry": "Dec 25",
+      "vol_ratio": 0.69,
+      "atr_pct": 2.09,
+      "points": -6,
+      "breakdown": {
+        "price_vs_ema20": false,
+        "price_vs_ema50": false,
+        "ema20_vs_ema50": false,
+        "momentum_5bar": false,
+        "volume_above_avg": false,
+        "atr_calm": false
+      }
+    },
+    {
+      "label": "QQQ",
+      "price": 644.1599731445312,
+      "chg": -1.5662964228291498,
+      "bias": "BEAR",
+      "conf": 82,
+      "iv": 42.9,
+      "ivr": 83,
+      "strategy": "Bear Call Spread",
+      "strikes": "S$678C / B$703C",
+      "expiry": "Dec 25",
+      "vol_ratio": 0.71,
+      "atr_pct": 3.23,
+      "points": -7,
+      "breakdown": {
+        "price_vs_ema20": false,
+        "price_vs_ema50": false,
+        "ema20_vs_ema50": false,
+        "momentum_5bar": false,
+        "volume_above_avg": false,
+        "atr_calm": false
+      }
+    },
+    {
+      "label": "DJX (DIA)",
+      "price": 504.4200134277344,
+      "chg": -0.618642947821535,
+      "bias": "BEAR",
+      "conf": 82,
+      "iv": 20.7,
+      "ivr": 68,
+      "strategy": "Bear Call Spread",
+      "strikes": "S$517C / B$527C",
+      "expiry": "Dec 25",
+      "vol_ratio": 0.67,
+      "atr_pct": 1.74,
+      "points": -6,
+      "breakdown": {
+        "price_vs_ema20": false,
+        "price_vs_ema50": false,
+        "ema20_vs_ema50": false,
+        "momentum_5bar": false,
+        "volume_above_avg": false,
+        "atr_calm": false
+      }
+    },
+    {
+      "label": "MRUT (IWM)",
+      "price": 271.44000244140625,
+      "chg": -1.5808504512463406,
+      "bias": "BEAR",
+      "conf": 82,
+      "iv": 26.3,
+      "ivr": 74,
+      "strategy": "Bear Call Spread",
+      "strikes": "S$280C / B$285C",
+      "expiry": "Dec 25",
+      "vol_ratio": 0.77,
+      "atr_pct": 2.02,
+      "points": -6,
+      "breakdown": {
+        "price_vs_ema20": false,
+        "price_vs_ema50": false,
+        "ema20_vs_ema50": false,
+        "momentum_5bar": false,
+        "volume_above_avg": false,
+        "atr_calm": false
+      }
+    }
+  ]
 }
