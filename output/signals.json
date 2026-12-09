@@ -13,7 +13,7 @@
       "strategy": "Bear Call Spread",
       "strikes": "S$747C / B$767C",
       "expiry": "Dec 25",
-      "vol_ratio": 0.58,
+      "vol_ratio": 0.59,
       "atr_pct": 2.02,
       "points": -6,
       "breakdown": {
@@ -36,7 +36,7 @@
       "strategy": "Bear Call Spread",
       "strikes": "S$682C / B$707C",
       "expiry": "Dec 25",
-      "vol_ratio": 0.6,
+      "vol_ratio": 0.61,
       "atr_pct": 3.11,
       "points": -7,
       "breakdown": {
@@ -59,7 +59,7 @@
       "strategy": "Bear Call Spread",
       "strikes": "S$520C / B$530C",
       "expiry": "Dec 25",
-      "vol_ratio": 0.59,
+      "vol_ratio": 0.6,
       "atr_pct": 1.66,
       "points": -6,
       "breakdown": {
