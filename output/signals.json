@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "run": "Midday",
+  "run": "Close",
   "signals": [
     {
       "label": "SPY",
@@ -13,7 +13,7 @@
       "strategy": "Bull Put Spread",
       "strikes": "S$707P / B$687P",
       "expiry": "Jan 8",
-      "vol_ratio": 0.81,
+      "vol_ratio": 0.84,
       "atr_pct": 1.64,
       "points": 0,
       "breakdown": {
@@ -59,7 +59,7 @@
       "strategy": "Bull Put Spread",
       "strikes": "S$484P / B$474P",
       "expiry": "Jan 8",
-      "vol_ratio": 0.63,
+      "vol_ratio": 0.7,
       "atr_pct": 1.47,
       "points": 1,
       "breakdown": {
@@ -82,7 +82,7 @@
       "strategy": "Bull Put Spread",
       "strikes": "S$261P / B$256P",
       "expiry": "Jan 8",
-      "vol_ratio": 0.9,
+      "vol_ratio": 0.91,
       "atr_pct": 1.67,
       "points": 0,
       "breakdown": {
