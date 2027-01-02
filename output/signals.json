@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "run": "Midday",
+  "run": "Close",
   "signals": [
     {
       "label": "SPY",
